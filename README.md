@@ -342,8 +342,8 @@ food-go-dashboard/
 ## Author
 
 **Akshit Reddy**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://www.linkedin.com/in/your-linkedin)
+- GitHub: [@your-username](https://github.com/saikumarsimhachalam/Food-go-dashboard-using--Excel)
+- LinkedIn: [your-linkedin]([[https://www.linkedin.com/in/saikumar-simhachalam)
 
 ---
 
